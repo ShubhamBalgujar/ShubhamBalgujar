@@ -1,12 +1,4 @@
-## Hi there 👋
-
-<!--
-**ShubhamBalgujar/ShubhamBalgujar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...# 💫 About Me:
+# 💫 About Me:
 I am working as React Native Developer.<br><br>Frontend-focused Software Developer with 6+ years of experience building high-performance mobile and web applications using React Native and<br>React.js. Skilled in Redux, Context API, Git, Firebase Crashlytics, and Azure Insights. Proven track record of optimizing app performance by 20% through<br>architectural refactoring. Adept at full-cycle development, cross-team collaboration, and deploying apps on iOS and Android platforms. Seeking to<br>contribute to impactful frontend initiatives with modern UI frameworks and robust integration strategies in dynamic development environments.
 
 
@@ -24,11 +16,3 @@ I am working as React Native Developer.<br><br>Frontend-focused Software Develop
 [![](https://visitcount.itsvg.in/api?id=ShubhamBalgujar&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
